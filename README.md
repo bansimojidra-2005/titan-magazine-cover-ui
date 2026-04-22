@@ -4,6 +4,7 @@
 
 ## 🌐 Live Demo
 👉 (link will come here later)
+(https://bansimojidra-2005.github.io/titan-magazine-cover-ui/)
 
 ---
 
